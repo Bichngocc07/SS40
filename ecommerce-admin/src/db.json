@@ -1,0 +1,16 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Áo Thun",
+      "category": "Quần áo",
+      "price": 150000,
+      "image": "",
+      "status": "active"
+    }
+  ],
+  "categories": [
+    { "id": 1, "name": "Quần áo" },
+    { "id": 2, "name": "Điện tử" }
+  ]
+}
